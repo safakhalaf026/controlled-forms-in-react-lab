@@ -40,3 +40,15 @@
 .read-the-docs {
   color: #888;
 }
+
+
+.bookCardsDiv{
+  display: flex;
+  flex-wrap: wrap;
+}
+.eachBookDiv{
+  margin: 5px;
+  border: 2px solid  rgb(30, 78, 78) ;
+  background-color: rgb(78, 135, 135);
+  color: black;
+}
